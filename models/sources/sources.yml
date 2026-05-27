@@ -1,0 +1,9 @@
+sources:
+  - name: staging
+    database: sureshbnb  
+    schema: staging  
+    tables:
+      - name: listings
+      - name: bookings
+      - name: hosts
+      
